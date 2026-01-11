@@ -1,6 +1,6 @@
 # LinkedIn Post Filter
 
-Advanced LinkedIn feed filter designed to clean your professional network from AI-generated content, certificate spam, memes, and distracting nonsense.
+LinkedIn feed filter designed to clean your professional network from AI-generated content, certificate spam, memes, and distracting nonsense.
 
 ![LinkedIn Post Filter Banner](https://img.shields.io/badge/LinkedIn-Filter-yellow?style=for-the-badge&logo=linkedin)
 ![Version](https://img.shields.io/badge/version-2.0-blue?style=for-the-badge)
@@ -8,18 +8,16 @@ Advanced LinkedIn feed filter designed to clean your professional network from A
 
 ## Overview
 
-LinkedIn Post Filter is a browser extension built to enhance your LinkedIn experience by automatically hiding posts that match specific clutter categories. It uses a sophisticated keyword-based system to detect and hide content, allowing you to focus on what truly matters in your professional feed.
+LinkedIn Post Filter is a browser extension built to enhance your LinkedIn experience by automatically hiding posts that match specific clutter categories. It uses a keyword-based system to hide content, allowing you to focus on what truly matters in your professional feed.
 
 ### Key Features
 
 - **AI Content Detection**: Automatically hides posts containing common AI-generated phrases and hustle-culture buzzwords.
-- **Certificate Filtering**: Removes "Happy to share" certification spam to keep your feed focused on actual updates.
+- **Certificate Filtering**: Removes "Happy to share" certification spam to keep your feed clean.
 - **Meme and Junk Filter**: Filters out low-effort memes and engagement-bait posts.
 - **Manual Control**: Peek at hidden posts with a "Show Post" button or manually hide them again.
 - **Real-time Customization**: Toggle filters on/off instantly via the Neo-Brutalist style popup.
 - **Lightweight and Fast**: Works silently in the background with minimal performance impact.
-
----
 
 ## How It Works
 
@@ -73,7 +71,7 @@ Contributions are welcome! If you have better keywords or want to add a new filt
 
 **Divyansh Tiwari**
 - Portfolio: [divyanshh.vecel.app](https://divyanshh.vecel.app/)
-- GitHub: [@divyanshh](https://github.com/divyanshh)
+- GitHub: [@divyanshh](https://github.com/DivyanshTiwari20)
 
 ---
 
